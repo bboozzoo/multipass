@@ -155,7 +155,8 @@ QString cmd::Launch::short_help() const
 
 QString cmd::Launch::description() const
 {
-    return QStringLiteral("Create and start a new instance.");
+    return QStringLiteral("Create and start a new instance.\n"
+                          "Use “multipass images” to see the available images.");
 }
 
 mp::ParseCode cmd::Launch::parse_args(mp::ArgParser* parser)
